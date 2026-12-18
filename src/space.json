@@ -1,0 +1,8 @@
+{
+  "description": "在 Space 里拍照或从相册选图并记录地点和心情，让 Muse 出现在合照里。",
+  "entry": "client/dist/index.html",
+  "name": "外出纪念照",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "wai-chu-ji-nian-zhao"
+}

@@ -1,0 +1,15 @@
+{
+  "spec": "1",
+  "name": "外出纪念照",
+  "version": "1.0.0",
+  "category": "生活",
+  "tags": [
+    "纪念照",
+    "相册",
+    "合照",
+    "拍立得"
+  ],
+  "summary": "拍照选图记地点心情，让 Muse 进合照存成纪念册。",
+  "requiredApps": [],
+  "cover": "screenshots/01.png"
+}

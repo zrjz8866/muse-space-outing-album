@@ -1,0 +1,87 @@
+@import url('https://fonts.googleapis.com/css2?family=Zhi+Mang+Xing&family=Noto+Serif+SC:wght@600;900&display=swap');
+@import "tailwindcss";
+@import "tailwindcss-safe-area";
+
+@theme {
+  --text-xs: 12px;
+  --text-xs--line-height: 16px;
+  --text-sm: 14px;
+  --text-sm--line-height: 20px;
+  --text-base: 16px;
+  --text-base--line-height: 24px;
+  --text-lg: 18px;
+  --text-lg--line-height: 28px;
+  --text-xl: 20px;
+  --text-xl--line-height: 28px;
+  --text-2xl: 24px;
+  --text-2xl--line-height: 32px;
+  --text-3xl: 30px;
+  --text-3xl--line-height: 36px;
+  --text-4xl: 36px;
+  --text-4xl--line-height: 40px;
+  --text-5xl: 48px;
+  --text-5xl--line-height: 52px;
+}
+
+:root {
+  color-scheme: light dark;
+  --bg: #e9efe4;
+  --surface: #fffdf6;
+  --surface-alt: #f4f0e2;
+  --text: #22302e;
+  --dim: #68766d;
+  --border: #d8ddca;
+  --accent: #e85a3c;
+  --on-accent: #ffffff;
+  --teal: #14524e;
+  --amber: #ffb84d;
+  --radius: 14px;
+  --space-surface: var(--surface);
+  --space-surface-alt: var(--surface-alt);
+  --space-muted: var(--dim);
+  --space-border: var(--border);
+  --space-accent: var(--accent);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0e2a2b;
+    --surface: #17393a;
+    --surface-alt: #1d4546;
+    --text: #f2ecdc;
+    --dim: #a8bcb0;
+    --border: #2a5453;
+    --accent: #ff7a59;
+    --on-accent: #2b1408;
+    --teal: #7fd1b9;
+    --amber: #ffb84d;
+  }
+}
+
+.font-hand {
+  font-family: "Zhi Mang Xing", "KaiTi", "STKaiti", cursive;
+}
+
+.font-display {
+  font-family: "Noto Serif SC", "Songti SC", serif;
+}
+
+/* dotted journal-paper backdrop */
+.journal-bg {
+  background-color: var(--bg);
+  background-image: radial-gradient(color-mix(in srgb, var(--text) 13%, transparent) 1.2px, transparent 1.3px);
+  background-size: 22px 22px;
+}
+
+/* strip of washi tape */
+.tape {
+  background: color-mix(in srgb, var(--amber) 72%, transparent);
+  box-shadow: 0 1px 3px rgb(0 0 0 / 0.18);
+  backdrop-filter: blur(1px);
+}
+
+@layer base {
+  button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) {
+    min-height: 2rem;
+  }
+}
